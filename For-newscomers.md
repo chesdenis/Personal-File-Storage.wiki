@@ -17,4 +17,6 @@
 * [Подключение Angular2 в ASP.NET Core MVC. Часть 1](https://www.youtube.com/watch?v=ibu-yyQ1Thc)
 * [Подключение Angular2 в ASP.NET Core MVC. Часть 2](https://www.youtube.com/watch?v=iq7QD7E9exk)
 * [Пишем видео сервер. ASP.NET Core & Angular2. Часть 1](https://www.youtube.com/watch?v=7LinjUAm6H8)
+* [Пишем видео сервер. ASP.NET Core & Angular2. Часть 2](https://youtu.be/4zwMHhMyVGs)
+* [Пишем видео сервер. ASP.NET Core & Angular2. Часть 3](https://youtu.be/PIBIg13LNvM)
 
