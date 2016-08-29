@@ -20,5 +20,6 @@
 * [Пишем видео сервер. ASP.NET Core & Angular2. Часть 2](https://youtu.be/4zwMHhMyVGs)
 * [Пишем видео сервер. ASP.NET Core & Angular2. Часть 3](https://youtu.be/PIBIg13LNvM)
 * [Пишем видео сервер. ASP.NET Core & Angular2. Часть 4](https://youtu.be/ehiFRLctxxs)
-...
+
+
 * [Пишем видео сервер. ASP.NET Core & Angular2. Часть 7](https://youtu.be/135815aQuDQ)
