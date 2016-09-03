@@ -20,7 +20,7 @@
 * [Пишем видео сервер. ASP.NET Core & Angular2. Часть 2](https://youtu.be/4zwMHhMyVGs)
 * [Пишем видео сервер. ASP.NET Core & Angular2. Часть 3](https://youtu.be/PIBIg13LNvM)
 * [Пишем видео сервер. ASP.NET Core & Angular2. Часть 4](https://youtu.be/ehiFRLctxxs)
-
 * [Пишем видео сервер. ASP.NET Core & Angular2. Часть 7](https://youtu.be/135815aQuDQ)
 * [Пишем видео сервер. ASP.NET Core & Angular2. Часть 8](https://www.youtube.com/watch?v=9dbgUeF7_uQ)
 * [Конфигурации билдов в VS Code Использование gulp typescript](https://www.youtube.com/watch?v=QSh68tg1qQc)
+* [Автоматический билд и деплой компонентов Angular2 VS Code ](https://youtu.be/c8UAxzCC-F8)
