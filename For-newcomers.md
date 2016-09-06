@@ -24,3 +24,4 @@
 * [Пишем видео сервер. ASP.NET Core & Angular2. Часть 8](https://www.youtube.com/watch?v=9dbgUeF7_uQ)
 * [Конфигурации билдов в VS Code Использование gulp typescript](https://www.youtube.com/watch?v=QSh68tg1qQc)
 * [Автоматический билд и деплой компонентов Angular2 VS Code ](https://youtu.be/c8UAxzCC-F8)
+* [Контейнеры и компоненты в Angular2](https://youtu.be/FArvHcPY2kQ)
